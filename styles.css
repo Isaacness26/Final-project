@@ -1,0 +1,34 @@
+body{
+    background-color: blue;
+    color: rgb(141, 120, 2);
+}
+header{
+    text-align: center;
+    background-color: darkgrey;
+    padding: 6px;
+    margin-bottom: 50px;
+
+}
+footer{
+    margin-top: 500px;
+}
+
+a{
+    margin-top: 700px;
+    background-color: darkgrey;
+    padding: 10px;
+    border-radius: 6px;
+    border-color: black;
+    
+}
+footer{
+    color: black;
+}
+p{
+    text-align: center;
+    color: goldenrod;
+    padding: 9px;
+    border-radius: 6px;
+    background-color: darkblue;
+    border-color: black;
+}
